@@ -1,0 +1,31 @@
+name = "panel-silence3"
+main = "panel-silence-worker.js"
+compatibility_date = "2024-11-06"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "KV"
+id = "a3f56f22feba475f92d0aa3f9be0fb25"
+
+[[durable_objects.bindings]]
+name = "LiveCounter"
+class_name = "LiveCounter"
+
+[exports.LiveCounter]
+type = "durable-object"
+storage = "sqlite"
+
+[vars]
+BRAND_FULL = "MASTER YOUSEF WOLF"
+BRAND_NAME = "MASTER YOUSEF"
+GEMINI_MODEL = "gemini-1.5-flash"
+PUBLIC_URL = "panel-silence3.panel-silence.workers.dev"
+SUPPORT_URL = "@Kmnbvczx0090 | @vpnstan2"
+TELEGRAM_CHANNEL = "https://t.me/vpnstan1"
+TG_ADMIN_ID = "7300596847"
+
+# Required secrets (set with: npx wrangler secret put SECRET_NAME)
+# TG_BOT_TOKEN
+# UUID
+# GEMINI_API_KEY
